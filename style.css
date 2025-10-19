@@ -16,7 +16,7 @@ body {
   align-items: center;
 }
 
-/* --- Halaman Intro --- */
+/* --- Halaman pembuka --- */
 #intro-screen {
   position: fixed;
   top: 0;
@@ -65,7 +65,7 @@ body {
   color: #ff1493;
 }
 
-/* Tombol Mulai */
+/* Tombol mulai */
 #start-btn {
   background: linear-gradient(90deg, #ff7f50, #ff1493);
   border: none;
